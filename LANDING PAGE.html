@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Landing Page</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #0f172a;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+header h2 {
+    color: #16a34a;
+}
+
+header a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #fef3c7;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #16a34a;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #15803d;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    gap: 40px;
+}
+
+.section img {
+    width: 40%;
+}
+
+.section-text {
+    width: 50%;
+}
+
+.section-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+    background-color: #f8fafc;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+}
+
+.card {
+    width: 30%;
+    text-align: center;
+}
+
+.card h3 {
+    margin-top: 15px;
+}
+
+.stats {
+    background-color: #fef2f2;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.stat h1 {
+    font-size: 48px;
+    color: #16a34a;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>SecureNet</h2>
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#secure">Security</a>
+        <a href="#features">Features</a>
+        <a href="#stats">Stats</a>
+    </nav>
+</header>
+
+<section class="hero" id="hero">
+    <h1>The service that just works</h1>
+    <p>Go further with a trusted and secure online experience</p>
+    <a href="#secure" class="btn">Get Started</a>
+</section>
+
+<section class="section" id="secure">
+    <img src="https://via.placeholder.com/400" alt="secure">
+    <div class="section-text">
+        <h2>Secure access worldwide</h2>
+        <p>Connect safely from anywhere in the world with reliable servers.</p>
+        <a href="#features" class="btn">Learn More</a>
+    </div>
+</section>
+
+<section class="section reverse">
+    <img src="https://via.placeholder.com/400" alt="safe">
+    <div class="section-text">
+        <h2>One click to a safer internet</h2>
+        <p>Protect your data and privacy with just a single click.</p>
+    </div>
+</section>
+
+<section class="section">
+    <img src="https://via.placeholder.com/400" alt="devices">
+    <div class="section-text">
+        <h2>Use on every device</h2>
+        <p>Phone, tablet, laptop — one solution covers all your needs.</p>
+        <a href="#stats" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <div class="card">
+        <h3>Strong Protection</h3>
+        <p>Advanced security keeps your data safe.</p>
+    </div>
+    <div class="card">
+        <h3>Works Everywhere</h3>
+        <p>Reliable access wherever you go.</p>
+    </div>
+    <div class="card">
+        <h3>Fast Connectivity</h3>
+        <p>Optimized for speed and performance.</p>
+    </div>
+</section>
+
+<section class="stats" id="stats">
+    <h2>Ultra-fast servers around the globe</h2>
+    <div class="stats-container">
+        <div class="stat">
+            <h1>160</h1>
+            <p>Locations</p>
+        </div>
+        <div class="stat">
+            <h1>94</h1>
+            <p>Countries</p>
+        </div>
+        <div class="stat">
+            <h1>∞</h1>
+            <p>Unlimited Bandwidth</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
